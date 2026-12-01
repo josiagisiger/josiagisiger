@@ -17,7 +17,7 @@ I live in Oberrieden ZH and speak German and English (C1).
 
 ## Portfolio
 
-[josiagisiger.github.io/portfolio](https://josiagisiger.github.io/portfolio/) ([Deutsch](https://josiagisiger.github.io/portfolio/de/)) · [source](https://github.com/josiagisiger/portfolio)
+[josiagisiger.github.io/portfolio](https://josiagisiger.github.io/portfolio/) · [source](https://github.com/josiagisiger/portfolio)
 
 My personal website, in English and German. It's built with Astro and TypeScript in strict mode and runs on GitHub Pages. Every change goes in through a pull request and only merges once the type check, the link check and an accessibility check with pa11y and axe (WCAG 2 AA) pass. release-please turns the merged changes into versioned releases.
 
