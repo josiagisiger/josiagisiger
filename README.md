@@ -1,4 +1,13 @@
-# Josia Gisiger
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:1d4f60,100:2f6f86&amp;height=150&amp;section=header&amp;text=Josia%20Gisiger&amp;fontColor=FFFFFF&amp;fontSize=56&amp;animation=twinkling&amp;fontAlignY=42&amp;desc=Oberrieden%20ZH&amp;descSize=16&amp;descAlignY=70" alt="Josia Gisiger, Oberrieden ZH" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=7FB6C8&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=520&amp;height=36&amp;lines=Cevi+leader+since+2017;On+the+conveniat27+project+team;Daily+driver%3A+CachyOS+%2B+Hyprland">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=2F6F86&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=520&amp;height=36&amp;lines=Cevi+leader+since+2017;On+the+conveniat27+project+team;Daily+driver%3A+CachyOS+%2B+Hyprland" alt="Cevi leader since 2017. On the conveniat27 project team. Daily driver: CachyOS with Hyprland." />
+</picture>
+
+</div>
 
 I live in Oberrieden ZH and speak German and English (C1).
 
@@ -12,7 +21,17 @@ I live in Oberrieden ZH and speak German and English (C1).
 
 My personal website, in English and German. It's built with Astro and TypeScript in strict mode and runs on GitHub Pages. Every change goes in through a pull request and only merges once the type check, the link check and an accessibility check with pa11y and axe (WCAG 2 AA) pass. release-please turns the merged changes into versioned releases.
 
-![GitHub stats for josiagisiger](https://github-readme-stats.vercel.app/api?username=josiagisiger&show_icons=true&hide_border=true&theme=transparent)
+## On GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/josiagisiger/josiagisiger/output/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/josiagisiger/josiagisiger/output/stats.svg" alt="GitHub stats for josiagisiger" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/josiagisiger/josiagisiger/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/josiagisiger/josiagisiger/output/snake.svg" alt="A snake eating my GitHub contribution graph" />
+</picture>
 
 ## Contact
 
