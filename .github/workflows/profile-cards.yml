@@ -1,6 +1,6 @@
 name: Profile cards
 
-# Builds the stats cards and the contribution snake for the profile README
+# Builds the typing stats line, the stats card and the contribution snake for the profile README
 # and publishes them to the `output` branch, so `main` stays free of bot commits.
 
 on:
@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/profile-cards.yml]
+    paths: [.github/workflows/profile-cards.yml, .github/scripts/**]
 
 permissions:
   contents: write
@@ -24,20 +24,17 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Stats card (light)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=00000000&title_color=2f6f86&icon_color=2f6f86&text_color=1f2328&ring_color=2f6f86
-          path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Typing stats line
+        run: node .github/scripts/typing-stats.mjs "${{ github.repository_owner }}" dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Stats card (dark)
+      - name: Stats card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=00000000&title_color=7fb6c8&icon_color=7fb6c8&text_color=c9d1d9&ring_color=7fb6c8
-          path: dist/stats-dark.svg
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=30,2f6f86,6d3fc0&title_color=ffffff&icon_color=e6dcff&text_color=ffffff&ring_color=ffffff
+          path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Contribution snake
@@ -45,8 +42,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#1d4f60&color_dots=#ebedf0,#b9d9e3,#7fb6c8,#4a8fa6,#2f6f86
-            dist/snake-dark.svg?palette=github-dark&color_snake=#c9d1d9&color_dots=#161b22,#1d4f60,#2f6f86,#4a8fa6,#7fb6c8
+            dist/snake.svg?color_snake=#4b2a8f&color_dots=#ebedf0,#a9c8d6,#6f9fc4,#6a6fc0,#6d3fc0
+            dist/snake-dark.svg?palette=github-dark&color_snake=#e6dcff&color_dots=#161b22,#24506a,#3f5f9e,#6450b8,#9a7be6
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v5
